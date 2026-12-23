@@ -1,0 +1,29 @@
+{
+  "workflow_id": "WF-2026-001",
+  "jira_key": "SCRUM-5",
+  "jira_url": "https://ravitejat92.atlassian.net/jira/browse/SCRUM-5",
+  "story_dir": "docs/plans/SCRUM-5",
+  "current_stage": "release",
+  "code_review_rounds": 0,
+  "stages": {
+    "requirements": { "status": "completed", "approved": true },
+    "architecture": { "status": "completed" },
+    "design_review": { "status": "completed" },
+    "implementation_plan": { "status": "completed", "approved": true },
+    "implementation": { "status": "completed" },
+    "code_review": { "status": "completed", "blocking_findings": 0 },
+    "verification": { "status": "completed", "tests_passed": 12, "tests_failed": 0 },
+    "release": { "status": "blocked_on_prerequisites", "pr_content_approved": true, "approved": false, "repo": "ravitejat92/claudecapstone_rt", "blockers": ["main has no commits", "git user.name/email unset"] },
+    "audit": { "status": "pending" }
+  },
+  "artifacts": {
+    "requirements": "docs/plans/SCRUM-5/requirements.md",
+    "architecture": "docs/plans/SCRUM-5/architecture.md",
+    "design_review": "docs/plans/SCRUM-5/design-review.md",
+    "impl_plan": "docs/plans/SCRUM-5/impl-plan.md",
+    "code_review": "docs/plans/SCRUM-5/code-review.md",
+    "verification": "docs/plans/SCRUM-5/verification.md",
+    "changelog": "docs/plans/SCRUM-5/changelog.md",
+    "pr_draft": "docs/plans/SCRUM-5/pr-draft.md"
+  }
+}
