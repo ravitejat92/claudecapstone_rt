@@ -3,16 +3,7 @@
 - Head branch: `feature/SCRUM-5-task-management-api`
 - Base branch: `main`
 - JIRA: https://ravitejat92.atlassian.net/jira/browse/SCRUM-5
-- Status: DRAFT. Not created. Awaiting explicit human approval.
-
-## Prerequisites (PR cannot be created until resolved)
-
-The PR was not created. These blockers were checked read-only on 2026-12-22 and must be fixed by the user first:
-
-1. `main` has no commits. `git log` reports: current branch 'main' does not have any commits yet. A PR needs an existing base branch that differs from the head. The initial scaffolding commit (impl-plan C-0) must be made on `main` and pushed, and the feature branch `feature/SCRUM-5-task-management-api` must be created (it does not exist yet).
-2. No GitHub remote is configured. `git remote -v` prints nothing. The user must provide the repository owner/name and add `origin`, then push `main` and the feature branch.
-3. Git identity is not set. `git config user.name` and `user.email` are both empty, so no commit can be made.
-4. The GitHub MCP server must be connected in the Claude Code session (`GITHUB_TOKEN` is read from the environment, never committed). `git push` also needs working git credentials.
+- Status: Approved by user. Branches pushed; PR creation via GitHub MCP failed (token lacks pull-request permission).
 
 ## Summary
 
@@ -96,7 +87,6 @@ Code review (round 1): APPROVED, 0 blocking findings, 4 NITs. Design review: APP
 
 ## Reviewer Checklist
 
-- [ ] Prerequisites above are resolved (initial commit on `main`, remote configured, git identity set)
 - [ ] Head is `feature/SCRUM-5-task-management-api` and base is `main`
 - [ ] Endpoints and status codes match the table in this PR and `requirements.md` section 4.1
 - [ ] 404 body is exactly `{"message": "Task with ID {id} does not exist"}`
