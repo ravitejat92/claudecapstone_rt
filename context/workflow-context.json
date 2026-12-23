@@ -13,7 +13,7 @@
     "implementation": { "status": "completed" },
     "code_review": { "status": "completed", "blocking_findings": 0 },
     "verification": { "status": "completed", "tests_passed": 12, "tests_failed": 0 },
-    "release": { "status": "blocked_on_prerequisites", "pr_content_approved": true, "approved": false, "repo": "ravitejat92/claudecapstone_rt", "blockers": ["main has no commits", "git user.name/email unset"] },
+    "release": { "status": "blocked_pr_creation", "pr_content_approved": true, "approved": true, "repo": "ravitejat92/claudecapstone_rt", "branches_pushed": true, "blockers": ["GitHub MCP create_pull_request denied: GITHUB_TOKEN lacks pull-request write permission"] },
     "audit": { "status": "pending" }
   },
   "artifacts": {
